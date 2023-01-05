@@ -1,4 +1,6 @@
 Informativa sulla privacy
+
+
 L'applicazione rispetta e protegge la privacy di tutti gli utenti del servizio. Al fine di fornirti servizi più accurati e personalizzati, l'applicazione utilizzerà e divulgherà i tuoi dati personali in conformità con le disposizioni della presente informativa sulla privacy. Tuttavia, l'applicazione tratterà tali informazioni con un alto grado di diligenza e prudenza. Salvo diversa disposizione nella presente informativa sulla privacy, l'applicazione non divulgherà o fornirà tali informazioni a terzi senza il vostro previo consenso. Questa applicazione aggiornerà questa politica sulla privacy di volta in volta. Accettando questo accordo di utilizzo del servizio dell'applicazione, si ritiene di aver accettato tutti i contenuti di questa politica sulla privacy. La presente informativa sulla privacy è parte integrante del contratto di utilizzo del servizio applicativo.
 1. Campo di applicazione
 (a) le informazioni personali di registrazione fornite dall'utente in base ai requisiti della domanda al momento della registrazione dell'account;
