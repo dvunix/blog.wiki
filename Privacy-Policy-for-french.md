@@ -1,0 +1,27 @@
+Politique de confidentialité
+L'application respecte et protège la vie privée de tous les utilisateurs du service. Afin de vous fournir un service plus précis et personnalisé, l’application utilisera et divulguera vos renseignements personnels conformément aux dispositions de la présente politique de confidentialité. Cependant, l'application traitera ce type d'information avec une grande prudence. Sauf indication contraire dans la présente politique de confidentialité, l'application ne divulguera ni ne fournira ces informations à des tiers sans votre autorisation préalable. Cette application mettra à jour cette politique de confidentialité de temps à autre. En acceptant ce contrat d'utilisation des services d'application, vous acceptez tout le contenu de cette politique de confidentialité. Cette politique de confidentialité fait partie intégrante du contrat d'utilisation des services d'application.
+1. Champ d'application
+(A) Les informations d'inscription personnelles que vous fournissez sur demande lors de l'inscription pour un compte de demande;
+(b) l'application reçoit et enregistre automatiquement des informations sur votre navigateur et votre ordinateur lorsque vous utilisez ce service Web ou accédez à cette plate - forme d'application Web, y compris, mais sans s'y limiter, votre adresse IP, le type de navigateur, l'utilisation de la langue, la date et l'heure de La visite, des informations sur les fonctionnalités logicielles et matérielles et les pages sur lesquelles vous devez enregistrer des données, telles que:
+(c) Les données personnelles de l’utilisateur que l’application a obtenues auprès de partenaires commerciaux par des voies légales.
+Vous comprenez et acceptez que les informations suivantes ne s'appliquent pas à cette politique de confidentialité:
+(A) Les informations sur les mots clés saisies lors de l’utilisation du Service de recherche fourni par la plateforme d’application;
+(b) Les informations et données pertinentes collectées par l’application que vous publiez dans l’application, y compris, mais sans s’y limiter, les activités de participation, les informations de transaction et les détails d’évaluation;
+(c) La violation de la loi ou des règles de l'application et les actions demandées contre vous.
+2. Utilisation des informations
+(A) l’application ne fournira, ne vendra, ne louera, ne partagera ou n’échangera pas vos informations personnelles avec un tiers non lié, à moins d’avoir obtenu votre autorisation préalable ou que le tiers et l’application de l’application (y compris les sociétés affiliées) vous fournissent les services individuellement ou conjointement, et à la fin des services, Il sera interdit d'accès afin de pouvoir accéder à toutes les informations qui l'ont précédé.
+(b) l’application ne permet pas à un tiers de collecter, éditer, vendre ou diffuser vos informations personnelles de quelque manière que ce soit, gratuitement. Si un utilisateur de la plate - forme d'application s'engage dans les activités susmentionnées, l'application a le droit de résilier le contrat de service avec cet utilisateur immédiatement après la découverte.
+(c) aux fins des utilisateurs des services, l’application peut, par l’utilisation de vos informations personnelles, vous fournir des informations qui vous intéressent, y compris, mais sans s’y limiter, des informations sur les produits et services qui vous sont envoyés ou partager des informations avec les partenaires de cette application afin qu’ils puissent vous envoyer des informations sur leurs produits et services, ce qui nécessite votre consentement préalable.
+3. Divulgation des renseignements
+L’application divulguera tout ou partie de vos renseignements personnels conformément à vos souhaits personnels ou à la loi dans les circonstances suivantes:
+(A) à des tiers avec votre consentement préalable;
+(b) Partager vos informations personnelles avec des tiers afin de fournir les produits et services que vous avez demandés;
+(c) à des tiers ou à des autorités administratives ou judiciaires, conformément aux dispositions légales applicables ou à la demande d’une autorité administrative ou judiciaire;
+(d) Si vous enfreignez les lois et règlements pertinents de la Chine ou le contrat de service d’application ou les règles connexes, vous devez les divulguer à un tiers;
+(e) Si vous êtes un plaignant qualifié en matière de propriété intellectuelle et que vous avez déposé une plainte, la divulguer au défendeur, à sa demande, afin que les parties puissent résoudre d’éventuels litiges en matière de droits;
+(f) dans le cadre d’une transaction créée sur la plate - forme d’application, si l’une des Parties remplit ou remplit partiellement ses obligations de transaction et demande la divulgation d’informations, l’application aura le droit de décider de fournir à l’utilisateur les coordonnées de l’autre partie et d’autres informations nécessaires pour aider à conclure la transaction ou à résoudre le litige.
+(g) toute autre divulgation que l’application juge appropriée en vertu de la loi, de la réglementation ou des politiques du site Web.
+4. Stockage et échange d'informations
+Les informations et données vous concernant collectées par l’application seront stockées sur les serveurs de l’application et / ou de ses sociétés affiliées et pourront être transférées vers votre pays, votre région ou le pays dans lequel l’application collecte les informations et données, et accessibles, stockées et affichées à l’étranger.
+5. Utilisation des cookies
+(A) Si vous ne refusez pas d’accepter les cookies
