@@ -1,0 +1,39 @@
+Política de Privacidade
+O aplicativo respeita e protege a privacidade de todos os usuários do serviço. A fim de fornecer serviços mais precisos e personalizados, o aplicativo usará e divulgará suas informações pessoais de acordo com as disposições desta política de privacidade. No entanto, o aplicativo tratará essas informações com um alto grau de diligência e prudência. Salvo disposição em contrário nesta política de privacidade, o aplicativo não divulgará ou fornecerá tais informações a terceiros sem sua permissão prévia. Esta aplicação irá atualizar esta política de privacidade de tempos em tempos. Ao concordar com este contrato de uso do serviço de aplicativo, considera-se que você concordou com todo o conteúdo desta política de privacidade. Esta política de privacidade é parte integrante do contrato de uso do serviço de aplicativo.
+1. Âmbito de aplicação
+(a) as informações pessoais de registro fornecidas por você de acordo com os requisitos do aplicativo quando você registra a conta do aplicativo;
+(b) a aplicação no seu uso deste serviço web, ou acesso a esta plataforma de aplicação web, a aplicação recebe e grava automaticamente as informações do seu navegador e computador, incluindo, mas não se limitando a, seu endereço IP, tipo de navegador, o uso do idioma, data e hora da visita, informações de recursos de software e hardware e a página que você precisa para registrar dados, tais como;
+(c) dados pessoais dos utilizadores obtidos através da aplicação de parceiros comerciais através de meios legais.
+Você entende e concorda que as seguintes informações não se aplicam a esta política de privacidade:
+(a) as informações de palavra-chave que introduz ao utilizar o serviço de pesquisa fornecido pela plataforma de aplicação;
+(b) informações relevantes e dados coletados pelo aplicativo que você libera no aplicativo, incluindo, mas não limitado a, participação em atividades, informações de transação e detalhes de avaliação;
+(c) agir em violação da lei ou das regras do pedido e da ação tomada contra você pelo pedido.
+2. Utilização da informação
+(a) o aplicativo não virá a terceiros irrelevantes para fornecer, vender, alugar, compartilhar ou trocar suas informações pessoais, a menos que obtenha sua permissão com antecedência, ou o terceiro e o aplicativo deste aplicativo (incluindo afiliadas) sozinho ou em conjunto para fornecer o serviço para você, e no final do serviço, será proibido de acesso para poder acessar todas as informações, incluindo suas anteriores.
+(b) o aplicativo não permite que terceiros coletem, editem, vendam ou divulguem suas informações pessoais gratuitamente por qualquer meio. Se qualquer usuário da plataforma de aplicativo se envolver nas atividades acima, o aplicativo terá o direito de rescindir imediatamente o contrato de serviço com esse usuário após a descoberta.
+(c) para fins de usuários do serviço, o aplicativo pode ser através do uso de suas informações pessoais, fornecer a você as informações que você tem interesse, incluindo, mas não limitado a, enviar informações sobre produtos e serviços, ou compartilhar informações com esses parceiros de aplicativo para que eles lhe enviem informações sobre seus produtos e serviços, que precisam de seu consentimento prévio).
+3. Divulgação de informações
+Nas seguintes circunstâncias, o aplicativo divulgará toda ou parte de suas informações pessoais de acordo com seus desejos pessoais ou leis:
+(a) divulgar a terceiros com o seu consentimento prévio;
+(b) compartilhar suas informações pessoais com terceiros para fornecer os produtos e serviços que você precisa;
+c) Divulgação a terceiros ou a organismos administrativos ou judiciais, nos termos das disposições legais aplicáveis ou a pedido de órgãos administrativos ou judiciais;
+(d) se você violar as leis e regulamentos relevantes da China ou o contrato de serviço de aplicativo ou regras relevantes, você precisa divulgar a terceiros;
+(e) se você for um reclamante qualificado de propriedade intelectual e tiver apresentado uma reclamação, divulgá-la ao demandado a pedido do demandado para que as partes possam resolver uma possível disputa de direitos;
+(f) Em uma transação criada na plataforma de aplicativos, se uma das partes executar ou executar parcialmente as obrigações de transação e pedidos de divulgação de informações, o aplicativo terá o direito de decidir fornecer ao usuário as informações de contato e outras informações necessárias da outra parte para facilitar a conclusão da transação ou a resolução de litígios.
+(g) outras divulgações que o aplicativo considere adequadas de acordo com leis, regulamentos ou políticas do site.
+4. Armazenamento e intercâmbio de informações
+As informações e dados sobre você coletados pelo aplicativo serão mantidos nos servidores do aplicativo e/ou suas empresas afiliadas, e podem ser transmitidos para o país, região onde você está localizado ou país onde as informações e dados coletados pelo aplicativo estão localizados e acessados, armazenados e exibidos no exterior.
+5. Utilização de cookies
+(a) se você não se recusar a aceitar cookies, o aplicativo irá definir ou acessar cookies em seu computador para que você possa fazer login ou usar os serviços ou funções da plataforma de aplicativo que dependem de cookies. Esta aplicação UTILIZA cookies para lhe fornecer mais informações
+Serviços atenciosos e personalizados, incluindo serviços de promoção.
+(b) você tem o direito de aceitar ou rejeitar cookies. Você pode rejeitar cookies modificando as configurações do seu navegador. No entanto, se optar por recusar a aceitação de cookies, poderá não conseguir iniciar sessão ou utilizar os serviços web ou funções desta aplicação que dependem de cookies.
+(c) as informações obtidas através de cookies definidos por este aplicativo serão aplicadas a esta política.
+6. Recolha de dados
+O aplicativo coleta suas pontuações de palavras e as carrega para nossos servidores para exibir seus rankings na edição de ranking global
+7. Segurança da informação
+(a) a conta do aplicativo tem a função de proteção de segurança, por favor, mantenha suas informações de nome de usuário e senha corretamente. Este aplicativo garantirá que suas informações não sejam perdidas, abusadas ou alteradas através da criptografia de senhas de usuário e outras medidas de segurança. Apesar das medidas de segurança acima mencionadas, observe também que não há "medidas de segurança perfeitas" na rede de informações.
+(b) ao usar os serviços da rede de aplicativos para realizar transações on-line, você inevitavelmente terá que entrar em contato com a contraparte ou potencial parceiro comercial
+8. Alterações a esta política de privacidade
+(a) se decidirmos alterar a nossa política de privacidade, publicaremos essas alterações nesta política, no nosso site e sempre que acharmos apropriado, para que você possa entender como coletamos e usamos suas informações pessoais, quem tem acesso a essas informações e em que circunstâncias as divulgaremos.
+(b) a empresa reserva-se o direito de modificar esta política a qualquer momento, por isso verifique-a frequentemente. Em caso de alterações importantes a esta política, a empresa irá informá-lo através do site.
+A Parte b divulga suas informações pessoais, tais como informações de contato ou endereço postal. Por favor, proteja suas informações pessoais adequadamente e forneça-as apenas a outras pessoas se necessário. Se você encontrar suas informações pessoais vazando, especialmente o nome de usuário e senha deste aplicativo, entre em contato com o serviço de atendimento ao cliente deste aplicativo imediatamente, para que o aplicativo possa tomar as medidas correspondentes.
