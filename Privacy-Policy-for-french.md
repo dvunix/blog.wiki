@@ -1,4 +1,5 @@
 Politique de confidentialité
+
 L'application respecte et protège la vie privée de tous les utilisateurs du service. Afin de vous fournir un service plus précis et personnalisé, l’application utilisera et divulguera vos renseignements personnels conformément aux dispositions de la présente politique de confidentialité. Cependant, l'application traitera ce type d'information avec une grande prudence. Sauf indication contraire dans la présente politique de confidentialité, l'application ne divulguera ni ne fournira ces informations à des tiers sans votre autorisation préalable. Cette application mettra à jour cette politique de confidentialité de temps à autre. En acceptant ce contrat d'utilisation des services d'application, vous acceptez tout le contenu de cette politique de confidentialité. Cette politique de confidentialité fait partie intégrante du contrat d'utilisation des services d'application.
 1. Champ d'application
 (A) Les informations d'inscription personnelles que vous fournissez sur demande lors de l'inscription pour un compte de demande;
